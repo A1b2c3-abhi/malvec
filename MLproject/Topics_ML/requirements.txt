@@ -1,0 +1,8 @@
+numpy
+pillow
+torch
+torchvision
+tqdm
+scikit-learn
+faiss-cpu
+streamlit
